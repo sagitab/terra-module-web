@@ -23,7 +23,7 @@ variable "image_tag" {
 variable "image_digest" {
   description = "The Docker image digest for the application (Node.js or Python app)."
   type        = string
-  default     = "app@sha256:6d92571c5ad9b7f3b27b8c573d0ff6167cea2ada4034337b42de992e3296b5bf"
+  default     = "nginx@sha256:fb01117203ff38c2f9af91db1a7409459182a37c87cced5cb442d1d8fcc66d19"
 }
 
 variable "network_name" {
